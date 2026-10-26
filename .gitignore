@@ -1,0 +1,6 @@
+.Rproj.user/
+*.RData
+*.rds
+*.fastq*
+*.bam
+__pycache__/
